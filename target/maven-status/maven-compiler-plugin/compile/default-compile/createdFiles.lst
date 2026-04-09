@@ -1,3 +1,7 @@
-com\mycompany\cyberstore\JakartaRestConfiguration.class
+com\mycompany\cyberstore\model\Producto.class
+com\mycompany\cyberstore\servlets\LogoutServlet.class
 com\mycompany\cyberstore\resources\JakartaEE11Resource.class
+com\mycompany\cyberstore\dao\ProductoDAO.class
+com\mycompany\cyberstore\JakartaRestConfiguration.class
+com\mycompany\cyberstore\servlets\ProductoServlet.class
 com\mycompany\cyberstore\servlets\LoginServlet.class
